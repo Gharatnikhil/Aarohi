@@ -1,0 +1,6 @@
+{
+  "name": "Aarohi Speciality Care Center",
+  "description": "Healthcare portal for patient appointments, medical records, medication reminders, and staff task management at Aarohi Speciality Care Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
